@@ -19,7 +19,7 @@ load_dotenv()
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
 EMBED_MODEL = "gemini-embedding-2"
 
-st.set_page_config(page_title="PageTalk", page_icon="💬", layout="centered")
+st.set_page_config(page_title="PageTalk", page_icon='assets/icon.png', layout="centered")
 BOOK = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 70" fill="#a47cfb">'
         '<path d="M14 2C30 0 42 5 48 14V60C40 52 28 50 14 52Z"/><path d="M86 2C70 0 58 5 52 14V60C60 52 72 50 86 52Z"/>'
         '<path d="M3 10H9V57C24 55 38 57 46 66C32 61 18 61 3 63Z"/><path d="M97 10H91V57C76 55 62 57 54 66C68 61 82 61 97 63Z"/></svg>')
