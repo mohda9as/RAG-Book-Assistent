@@ -1,1 +1,12 @@
 .env
+history_data/
+
+.env
+.venv/
+venv/
+history_data/
+PIP_CACHE_DIR/
+TEMP/
+TMP/
+app_old.py
+requirements_old.txt

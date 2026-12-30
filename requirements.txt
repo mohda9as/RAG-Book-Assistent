@@ -1,52 +1,6 @@
-langchain
-langchain-core
-langchain-community
-
-# LLM Providers
-
-langchain-openai
-langchain-mistralai
-openai
-mistralai
-
-# Vector Database
-
-chromadb
-
-# Embedding Models
-
-sentence-transformers
-
-# Document Loaders dependencies
-
+streamlit>=1.50
+google-genai>=2.0
 pypdf
-unstructured
-beautifulsoup4
-lxml
-
-# Text Processing
-
-tiktoken
-
-# Environment Variables
-
-python-dotenv
-
-# Data Handling
-
-pandas
+python-pptx
 numpy
-
-# API / App Layer (optional but common in RAG apps)
-
-fastapi
-uvicorn
-
-# UI (optional)
-
-streamlit
-
-# Utilities
-
-tqdm
-requests
+python-dotenv
